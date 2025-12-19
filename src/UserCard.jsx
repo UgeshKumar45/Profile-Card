@@ -1,3 +1,4 @@
+import PropTypes from "prop-types"
 const UserData =[
   { 
     name: "JANANI U", 
@@ -69,4 +70,13 @@ export const UserCard = () => {
 {
     // <User name= "JANANI U" city= "Palani" description = "Java Developer" skills = {["UI/UX","HTML","CSS","REACT","NODE","MANGODP","JAVA SCRIPT"]} online={false} profile="images/image2.jpg" />
     
+}
+
+user.PropTypes = {
+    name:PropTypes.string.isRequired,
+    city:PropTypes.string.isRequired,
+    description:PropTypes.string.isRequired,
+    skills:PropTypes.arrayOf(PropTypes.string).isRequired,
+    online:PropTypes.bool.isRequired,
+    profile:PropTypes.string.isRequired
 }
